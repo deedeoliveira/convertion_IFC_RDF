@@ -1,0 +1,44 @@
+@prefix ifc: <http://example.org/ifc#> .
+
+<http://example.org/ifc#0E7dCM_7vBJxFj5usnAR$O> a ifc:IfcSpace ;
+    ifc:globalId "0E7dCM_7vBJxFj5usnAR$O" ;
+    ifc:hasPropertySet <http://example.org/ifc#3ai$rUaIoKpCRbdqPiBbzX> ;
+    ifc:name "1" .
+
+<http://example.org/ifc#0E7dCM_7vBJxFj5usnAR$Y> a ifc:IfcSpace ;
+    ifc:globalId "0E7dCM_7vBJxFj5usnAR$Y" ;
+    ifc:hasPropertySet ifc:165EdUsBOMBEOEAoPECfVX ;
+    ifc:name "3" .
+
+<http://example.org/ifc#0E7dCM_7vBJxFj5usnAR$b> a ifc:IfcSpace ;
+    ifc:globalId "0E7dCM_7vBJxFj5usnAR$b" ;
+    ifc:hasPropertySet ifc:2lF4cfu58XzurJCsYWKaOk ;
+    ifc:name "2" .
+
+ifc:165EdUsBOMBEOEAoPECfVX a ifc:IfcPropertySet ;
+    ifc:hasProperty ifc:165EdUsBOMBEOEAoPECfVX_Id_Uminho ;
+    ifc:name "UMinho_Inventory" .
+
+ifc:165EdUsBOMBEOEAoPECfVX_Id_Uminho a ifc:IfcPropertySingleValue ;
+    ifc:name "Id_Uminho" ;
+    ifc:nominalValue "WT3" ;
+    ifc:valueType "entity_instance" .
+
+ifc:2lF4cfu58XzurJCsYWKaOk a ifc:IfcPropertySet ;
+    ifc:hasProperty ifc:2lF4cfu58XzurJCsYWKaOk_Id_Uminho ;
+    ifc:name "UMinho_Inventory" .
+
+ifc:2lF4cfu58XzurJCsYWKaOk_Id_Uminho a ifc:IfcPropertySingleValue ;
+    ifc:name "Id_Uminho" ;
+    ifc:nominalValue "WT2" ;
+    ifc:valueType "entity_instance" .
+
+<http://example.org/ifc#3ai$rUaIoKpCRbdqPiBbzX> a ifc:IfcPropertySet ;
+    ifc:hasProperty <http://example.org/ifc#3ai$rUaIoKpCRbdqPiBbzX_Id_Uminho> ;
+    ifc:name "UMinho_Inventory" .
+
+<http://example.org/ifc#3ai$rUaIoKpCRbdqPiBbzX_Id_Uminho> a ifc:IfcPropertySingleValue ;
+    ifc:name "Id_Uminho" ;
+    ifc:nominalValue "WT1" ;
+    ifc:valueType "entity_instance" .
+
